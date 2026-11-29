@@ -63,45 +63,45 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Other                    25 hrs 28 mins      ████████████████████░░░░░   79.54 %
-Java                     5 hrs 33 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.36 %
-Markdown                 24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 %
-Bash                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 %
-Swift                    6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 %
+Other                    21 hrs 41 mins      █████████████████████░░░░   85.23 %
+Java                     2 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.23 %
+Markdown                 24 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 %
+Bash                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 %
+Swift                    6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 %
 
 🔥 Editors:
-IntelliJ IDEA            18 hrs 28 mins      ██████████████░░░░░░░░░░░   57.69 %
-Neovim                   10 hrs 6 mins       ████████░░░░░░░░░░░░░░░░░   31.56 %
-Emacs                    3 hrs 15 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.16 %
-Zed                      5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
-Vim                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 %
+IntelliJ IDEA            18 hrs 23 mins      ██████████████████░░░░░░░   72.26 %
+Neovim                   6 hrs 19 mins       ██████░░░░░░░░░░░░░░░░░░░   24.86 %
+Emacs                    38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 %
+Vim                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 %
+Antigravity              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 %
 
 💻 Operating System:
-Mac                      28 hrs 35 mins      ██████████████████████░░░   89.26 %
-Linux                    3 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.74 %
+Mac                      24 hrs 43 mins      ████████████████████████░   97.14 %
+Linux                    43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 28 hrs 3 mins (87.64%)
+⏱ AI Coding Time: 24 hrs 17 mins (95.41%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 3,220,480 Input Tokens, 123,883 Output Tokens
+🔤 2,574,346 Input Tokens, 111,008 Output Tokens
 
-🧠 395 AI Sessions, 113 AI Prompts
+🧠 301 AI Sessions, 101 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 149 characters per prompt
+📝 Concise Prompter — average 164 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
-Last Updated on 28/11/2026 11:44:15 UTC
+Last Updated on 29/11/2026 11:56:05 UTC
 <!--END_SECTION:waka-->
 
 </details>
