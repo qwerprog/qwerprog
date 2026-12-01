@@ -63,44 +63,38 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Other                    7 hrs 42 mins       ██████████████████████░░░   86.14 %
-Java                     41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.82 %
-Bash                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 %
-Markdown                 8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.62 %
-Swift                    6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.12 %
+Other                    6 hrs 5 mins        █████████████████████████   99.40 %
+Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 %
+Java                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 %
 
 🔥 Editors:
-IntelliJ IDEA            5 hrs 15 mins       ███████████████░░░░░░░░░░   58.88 %
-Neovim                   3 hrs 34 mins       ██████████░░░░░░░░░░░░░░░   40.04 %
-Vim                      4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 %
-Antigravity              1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 %
+IntelliJ IDEA            6 hrs 7 mins        █████████████████████████   100.00 %
 
 💻 Operating System:
-Mac                      8 hrs 51 mins       █████████████████████████   98.96 %
-Linux                    5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 %
+Mac                      6 hrs 7 mins        █████████████████████████   100.00 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 8 hrs 41 mins (97.14%)
+⏱ AI Coding Time: 6 hrs 5 mins (99.4%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 1,874,102 Input Tokens, 61,280 Output Tokens
+🔤 406,652 Input Tokens, 35,562 Output Tokens
 
-🧠 73 AI Sessions, 37 AI Prompts
+🧠 19 AI Sessions, 48 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 182 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
+📝 Concise Prompter — average 19 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
-Last Updated on 30/11/2026 13:40:18 UTC
+Last Updated on 01/12/2026 21:03:25 UTC
 <!--END_SECTION:waka-->
 
 </details>
