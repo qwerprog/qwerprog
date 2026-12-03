@@ -55,7 +55,7 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 
 <!--START_SECTION:waka-->
 ![Code Time](https://img.shields.io/badge/Code%20Time-521%20hrs%2028%20mins-blue?style=flat-square)
-![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-299%20hrs%204%20mins-blue?style=flat-square)
+![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-299%20hrs%2033%20mins-blue?style=flat-square)
 
 📊 **This Week I Spent My Time On**
 
@@ -63,38 +63,41 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Other                    6 hrs 5 mins        █████████████████████████   99.40 %
-Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 %
-Java                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 %
+Other                    2 hrs 18 mins       █████████████████████████   98.42 %
+Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.03 %
+Java                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 %
 
 🔥 Editors:
-IntelliJ IDEA            6 hrs 7 mins        █████████████████████████   100.00 %
+IntelliJ IDEA            1 hr 51 mins        ████████████████████░░░░░   79.62 %
+Neovim                   28 mins             █████░░░░░░░░░░░░░░░░░░░░   20.38 %
 
 💻 Operating System:
-Mac                      6 hrs 7 mins        █████████████████████████   100.00 %
+Mac                      1 hr 51 mins        ████████████████████░░░░░   79.62 %
+Linux                    28 mins             █████░░░░░░░░░░░░░░░░░░░░   20.38 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 6 hrs 5 mins (99.4%)
+⏱ AI Coding Time: 2 hrs 18 mins (98.42%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 406,652 Input Tokens, 35,562 Output Tokens
+🔤 4,699,305 Input Tokens, 51,681 Output Tokens
 
-🧠 19 AI Sessions, 48 AI Prompts
+🧠 6 AI Sessions, 22 AI Prompts
 
+Grok                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 19 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📝 Concise Prompter — average 13 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
-Last Updated on 01/12/2026 21:03:25 UTC
+Last Updated on 03/12/2026 02:16:27 UTC
 <!--END_SECTION:waka-->
 
 </details>
