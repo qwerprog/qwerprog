@@ -55,7 +55,7 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 
 <!--START_SECTION:waka-->
 ![Code Time](https://img.shields.io/badge/Code%20Time-521%20hrs%2028%20mins-blue?style=flat-square)
-![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-299%20hrs%2033%20mins-blue?style=flat-square)
+![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-301%20hrs%2041%20mins-blue?style=flat-square)
 
 📊 **This Week I Spent My Time On**
 
@@ -63,36 +63,40 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Other                    28 mins             █████████████████████████   100.00 %
+Other                    6 hrs 8 mins        █████████████████████████   100.00 %
 
 🔥 Editors:
-Neovim                   28 mins             █████████████████████████   100.00 %
+Neovim                   3 hrs 36 mins       ███████████████░░░░░░░░░░   58.63 %
+Vim                      2 hrs 32 mins       ██████████░░░░░░░░░░░░░░░   41.37 %
 
 💻 Operating System:
-Linux                    28 mins             █████████████████████████   100.00 %
+Mac                      5 hrs 40 mins       ███████████████████████░░   92.24 %
+Linux                    28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.76 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 28 mins (100%)
+⏱ AI Coding Time: 6 hrs 8 mins (100%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 4,344,504 Input Tokens, 28,231 Output Tokens
+🔤 4,523,569 Input Tokens, 50,592 Output Tokens
 
-🧠 1 AI Sessions, 10 AI Prompts
+🧠 29 AI Sessions, 107 AI Prompts
 
 Grok                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 16 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
+📝 Concise Prompter — average 26 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
-Last Updated on 05/12/2026 11:56:55 UTC
+Last Updated on 06/12/2026 11:53:57 UTC
 <!--END_SECTION:waka-->
 
 </details>
