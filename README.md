@@ -63,27 +63,27 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Other                    6 hrs 8 mins        █████████████████████████   100.00 %
+Other                    6 hrs 7 mins        █████████████████████████   100.00 %
 
 🔥 Editors:
-Neovim                   3 hrs 36 mins       ███████████████░░░░░░░░░░   58.63 %
-Vim                      2 hrs 32 mins       ██████████░░░░░░░░░░░░░░░   41.37 %
+Neovim                   3 hrs 35 mins       ███████████████░░░░░░░░░░   58.54 %
+Vim                      2 hrs 32 mins       ██████████░░░░░░░░░░░░░░░   41.46 %
 
 💻 Operating System:
-Mac                      5 hrs 40 mins       ███████████████████████░░   92.24 %
-Linux                    28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.76 %
+Mac                      5 hrs 39 mins       ███████████████████████░░   92.22 %
+Linux                    28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 6 hrs 8 mins (100%)
+⏱ AI Coding Time: 6 hrs 7 mins (100%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
 🔤 4,523,569 Input Tokens, 50,592 Output Tokens
 
-🧠 29 AI Sessions, 107 AI Prompts
+🧠 28 AI Sessions, 106 AI Prompts
 
 Grok                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
@@ -96,7 +96,7 @@ Opus                     0 lines             ░░░░░░░░░░░�
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
-Last Updated on 08/12/2026 14:25:42 UTC
+Last Updated on 09/12/2026 16:43:45 UTC
 <!--END_SECTION:waka-->
 
 </details>
