@@ -54,7 +54,7 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 <summary>Weekly coding & AI stats (WakaTime)</summary>
 
 <!--START_SECTION:waka-->
-![Code Time](https://img.shields.io/badge/Code%20Time-521%20hrs%2028%20mins-blue?style=flat-square)
+![Code Time](https://img.shields.io/badge/Code%20Time-521%20hrs%2049%20mins-blue?style=flat-square)
 ![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-301%20hrs%2041%20mins-blue?style=flat-square)
 
 📊 **This Week I Spent My Time On**
@@ -63,40 +63,49 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Other                    6 hrs 7 mins        █████████████████████████   100.00 %
+Other                    6 hrs 59 mins       ███████████████████████░░   93.18 %
+Python                   20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 %
+JSON                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 %
+shell script             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 %
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 %
 
 🔥 Editors:
-Neovim                   3 hrs 35 mins       ███████████████░░░░░░░░░░   58.54 %
-Vim                      2 hrs 32 mins       ██████████░░░░░░░░░░░░░░░   41.46 %
+Neovim                   3 hrs 6 mins        ██████████░░░░░░░░░░░░░░░   41.51 %
+Zed                      2 hrs 34 mins       █████████░░░░░░░░░░░░░░░░   34.40 %
+Vim                      1 hr 12 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.17 %
+OpenCode                 27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 %
+Claude Code              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 %
 
 💻 Operating System:
-Mac                      5 hrs 39 mins       ███████████████████████░░   92.22 %
-Linux                    28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 %
+Mac                      4 hrs 19 mins       ██████████████░░░░░░░░░░░   57.67 %
+Linux                    3 hrs 10 mins       ███████████░░░░░░░░░░░░░░   42.33 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 6 hrs 7 mins (100%)
+⏱ AI Coding Time: 7 hrs 8 mins (95.29%)
 
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+✍️ 0 lines written by AI, 38 lines written by hand (0% AI-written)
 
-🔤 4,523,569 Input Tokens, 50,592 Output Tokens
+🔤 525,942 Input Tokens, 188,398 Output Tokens
 
-🧠 28 AI Sessions, 106 AI Prompts
+🧠 59 AI Sessions, 204 AI Prompts
 
-Grok                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+Tencent Hy               0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+Grok                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 26 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+📄 Detailed Prompter — average 991 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+👀 Hands-On Reviewer — 100% of changed lines were hand-edited
 ```
 
-Last Updated on 09/12/2026 16:43:45 UTC
+Last Updated on 10/12/2026 18:10:06 UTC
 <!--END_SECTION:waka-->
 
 </details>
