@@ -63,49 +63,44 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Other                    6 hrs 59 mins       ███████████████████████░░   93.18 %
-Python                   20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 %
-JSON                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 %
-shell script             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 %
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 %
+Other                    3 hrs               █████████████████████░░░░   85.49 %
+Python                   20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.81 %
+JSON                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 %
+shell script             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 %
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 %
 
 🔥 Editors:
-Neovim                   3 hrs 6 mins        ██████████░░░░░░░░░░░░░░░   41.51 %
-Zed                      2 hrs 34 mins       █████████░░░░░░░░░░░░░░░░   34.40 %
-Vim                      1 hr 12 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.17 %
-OpenCode                 27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 %
-Claude Code              8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 %
+Neovim                   2 hrs 8 mins        ███████████████░░░░░░░░░░   60.70 %
+Zed                      1 hr 15 mins        █████████░░░░░░░░░░░░░░░░   35.48 %
+Claude Code              8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 %
 
 💻 Operating System:
-Mac                      4 hrs 19 mins       ██████████████░░░░░░░░░░░   57.67 %
-Linux                    3 hrs 10 mins       ███████████░░░░░░░░░░░░░░   42.33 %
+Mac                      2 hrs 8 mins        ███████████████░░░░░░░░░░   60.70 %
+Linux                    1 hr 23 mins        ██████████░░░░░░░░░░░░░░░   39.30 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 7 hrs 8 mins (95.29%)
+⏱ AI Coding Time: 3 hrs 10 mins (89.98%)
 
 ✍️ 0 lines written by AI, 38 lines written by hand (0% AI-written)
 
-🔤 525,942 Input Tokens, 188,398 Output Tokens
+🔤 337,298 Input Tokens, 176,727 Output Tokens
 
-🧠 59 AI Sessions, 204 AI Prompts
+🧠 45 AI Sessions, 73 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
-Tencent Hy               0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
-Grok                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📄 Detailed Prompter — average 991 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📚 Verbose Prompter — average 2,740 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
 👀 Hands-On Reviewer — 100% of changed lines were hand-edited
 ```
 
-Last Updated on 10/12/2026 18:10:06 UTC
+Last Updated on 11/12/2026 19:33:07 UTC
 <!--END_SECTION:waka-->
 
 </details>
