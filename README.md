@@ -63,44 +63,41 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Other                    3 hrs               █████████████████████░░░░   85.49 %
-Python                   20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.81 %
-JSON                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 %
-shell script             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.11 %
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 %
+Other                    52 mins             ████████████████░░░░░░░░░   63.08 %
+Python                   20 mins             ██████░░░░░░░░░░░░░░░░░░░   24.97 %
+JSON                     9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.43 %
+shell script             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 %
 
 🔥 Editors:
-Neovim                   2 hrs 8 mins        ███████████████░░░░░░░░░░   60.70 %
-Zed                      1 hr 15 mins        █████████░░░░░░░░░░░░░░░░   35.48 %
-Claude Code              8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 %
+Zed                      1 hr 15 mins        ███████████████████████░░   90.26 %
+Claude Code              8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 %
 
 💻 Operating System:
-Mac                      2 hrs 8 mins        ███████████████░░░░░░░░░░   60.70 %
-Linux                    1 hr 23 mins        ██████████░░░░░░░░░░░░░░░   39.30 %
+Linux                    1 hr 23 mins        █████████████████████████   100.00 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 3 hrs 10 mins (89.98%)
+⏱ AI Coding Time: 1 hr 1 min (74.51%)
 
 ✍️ 0 lines written by AI, 38 lines written by hand (0% AI-written)
 
-🔤 337,298 Input Tokens, 176,727 Output Tokens
+🔤 236,937 Input Tokens, 154,875 Output Tokens
 
-🧠 45 AI Sessions, 73 AI Prompts
+🧠 31 AI Sessions, 42 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
-Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📚 Verbose Prompter — average 2,740 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📚 Verbose Prompter — average 4,724 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
 👀 Hands-On Reviewer — 100% of changed lines were hand-edited
 ```
 
-Last Updated on 12/12/2026 18:15:24 UTC
+Last Updated on 13/12/2026 17:41:43 UTC
 <!--END_SECTION:waka-->
 
 </details>
