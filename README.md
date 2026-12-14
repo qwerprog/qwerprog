@@ -63,41 +63,40 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Other                    52 mins             ████████████████░░░░░░░░░   63.08 %
-Python                   20 mins             ██████░░░░░░░░░░░░░░░░░░░   24.97 %
-JSON                     9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.43 %
-shell script             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 %
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 %
+Other                    36 mins             ██████████████░░░░░░░░░░░   54.35 %
+Python                   20 mins             ████████░░░░░░░░░░░░░░░░░   30.87 %
+JSON                     9 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.13 %
+shell script             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 %
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 %
 
 🔥 Editors:
-Zed                      1 hr 15 mins        ███████████████████████░░   90.26 %
-Claude Code              8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 %
+Zed                      1 hr 7 mins         █████████████████████████   100.00 %
 
 💻 Operating System:
-Linux                    1 hr 23 mins        █████████████████████████   100.00 %
+Linux                    1 hr 7 mins         █████████████████████████   100.00 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 1 hr 1 min (74.51%)
+⏱ AI Coding Time: 46 mins (68.48%)
 
 ✍️ 0 lines written by AI, 38 lines written by hand (0% AI-written)
 
-🔤 236,937 Input Tokens, 154,875 Output Tokens
+🔤 9,023 Input Tokens, 860 Output Tokens
 
-🧠 31 AI Sessions, 42 AI Prompts
+🧠 3 AI Sessions, 13 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📚 Verbose Prompter — average 4,724 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
+📝 Concise Prompter — average 16 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
 👀 Hands-On Reviewer — 100% of changed lines were hand-edited
 ```
 
-Last Updated on 13/12/2026 17:41:43 UTC
+Last Updated on 14/12/2026 19:14:29 UTC
 <!--END_SECTION:waka-->
 
 </details>
