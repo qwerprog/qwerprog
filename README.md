@@ -63,40 +63,24 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Other                    36 mins             ██████████████░░░░░░░░░░░   54.35 %
-Python                   20 mins             ████████░░░░░░░░░░░░░░░░░   30.87 %
-JSON                     9 mins              ████░░░░░░░░░░░░░░░░░░░░░   14.13 %
-shell script             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 %
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 %
+Python                   20 mins             ████████████████████████░   97.96 %
+shell script             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 %
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 %
 
 🔥 Editors:
-Zed                      1 hr 7 mins         █████████████████████████   100.00 %
+Zed                      21 mins             █████████████████████████   100.00 %
 
 💻 Operating System:
-Linux                    1 hr 7 mins         █████████████████████████   100.00 %
+Linux                    21 mins             █████████████████████████   100.00 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 46 mins (68.48%)
-
-✍️ 0 lines written by AI, 38 lines written by hand (0% AI-written)
-
-🔤 9,023 Input Tokens, 860 Output Tokens
-
-🧠 3 AI Sessions, 13 AI Prompts
-
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 16 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-👀 Hands-On Reviewer — 100% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
-Last Updated on 14/12/2026 19:14:29 UTC
+Last Updated on 15/12/2026 23:04:56 UTC
 <!--END_SECTION:waka-->
 
 </details>
