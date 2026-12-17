@@ -63,15 +63,13 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Python                   20 mins             ████████████████████████░   97.96 %
-shell script             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 %
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.94 %
+No Activity Tracked This Week
 
 🔥 Editors:
-Zed                      21 mins             █████████████████████████   100.00 %
+No Activity Tracked This Week
 
 💻 Operating System:
-Linux                    21 mins             █████████████████████████   100.00 %
+No Activity Tracked This Week
 ```
 
 🤖 **AI Coding This Week**
@@ -80,7 +78,7 @@ Linux                    21 mins             ███████████�
 No AI Coding Activity Tracked This Week
 ```
 
-Last Updated on 16/12/2026 14:22:58 UTC
+Last Updated on 17/12/2026 09:49:21 UTC
 <!--END_SECTION:waka-->
 
 </details>
