@@ -54,8 +54,8 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 <summary>Weekly coding & AI stats (WakaTime)</summary>
 
 <!--START_SECTION:waka-->
-![Code Time](https://img.shields.io/badge/Code%20Time-521%20hrs%2049%20mins-blue?style=flat-square)
-![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-301%20hrs%2041%20mins-blue?style=flat-square)
+![Code Time](https://img.shields.io/badge/Code%20Time-522%20hrs%205%20mins-blue?style=flat-square)
+![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-304%20hrs%2025%20mins-blue?style=flat-square)
 
 📊 **This Week I Spent My Time On**
 
@@ -63,22 +63,45 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-No Activity Tracked This Week
+Other                    2 hrs 28 mins       ███████████████████████░░   90.53 %
+Markdown                 7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.60 %
+Rust                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 %
+XML                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 %
 
 🔥 Editors:
-No Activity Tracked This Week
+OpenCode                 1 hr 6 mins         ██████████░░░░░░░░░░░░░░░   40.82 %
+Opencode Cli             37 mins             ██████░░░░░░░░░░░░░░░░░░░   23.13 %
+Antigravity              34 mins             █████░░░░░░░░░░░░░░░░░░░░   21.13 %
+Zed                      23 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.61 %
+Emacs                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 %
 
 💻 Operating System:
-No Activity Tracked This Week
+Linux                    2 hrs 43 mins       █████████████████████████   100.00 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 2 hrs 43 mins (99.71%)
+
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+
+🔤 357,315 Input Tokens, 53,167 Output Tokens
+
+🧠 11 AI Sessions, 39 AI Prompts
+
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+K                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+Zed                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 24 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
-Last Updated on 19/12/2026 09:12:45 UTC
+Last Updated on 20/12/2026 09:23:08 UTC
 <!--END_SECTION:waka-->
 
 </details>
