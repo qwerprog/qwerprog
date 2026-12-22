@@ -63,45 +63,47 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Other                    2 hrs 28 mins       ███████████████████████░░   90.53 %
-Markdown                 7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.60 %
-Rust                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.56 %
-XML                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 %
+Other                    3 hrs 32 mins       ███████████████████████░░   93.22 %
+Markdown                 7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.30 %
+Rust                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 %
+XML                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 %
 
 🔥 Editors:
-OpenCode                 1 hr 6 mins         ██████████░░░░░░░░░░░░░░░   40.82 %
-Opencode Cli             37 mins             ██████░░░░░░░░░░░░░░░░░░░   23.13 %
-Antigravity              34 mins             █████░░░░░░░░░░░░░░░░░░░░   21.13 %
-Zed                      23 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.61 %
-Emacs                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 %
+OpenCode                 1 hr 25 mins        █████████░░░░░░░░░░░░░░░░   37.57 %
+Opencode Cli             1 hr 19 mins        █████████░░░░░░░░░░░░░░░░   34.80 %
+Antigravity              34 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.15 %
+Zed                      23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.47 %
+Emacs                    4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 %
 
 💻 Operating System:
-Linux                    2 hrs 43 mins       █████████████████████████   100.00 %
+Linux                    3 hrs 48 mins       █████████████████████████   100.00 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 2 hrs 43 mins (99.71%)
+⏱ AI Coding Time: 3 hrs 47 mins (99.79%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 357,315 Input Tokens, 53,167 Output Tokens
+🔤 468,007 Input Tokens, 78,332 Output Tokens
 
-🧠 11 AI Sessions, 39 AI Prompts
+🧠 16 AI Sessions, 69 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 K                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+Tencent Hy               0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
+GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 Zed                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 24 characters per prompt
+📝 Concise Prompter — average 87 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
-Last Updated on 21/12/2026 10:34:02 UTC
+Last Updated on 22/12/2026 10:12:52 UTC
 <!--END_SECTION:waka-->
 
 </details>
