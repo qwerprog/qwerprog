@@ -54,8 +54,8 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 <summary>Weekly coding & AI stats (WakaTime)</summary>
 
 <!--START_SECTION:waka-->
-![Code Time](https://img.shields.io/badge/Code%20Time-522%20hrs%205%20mins-blue?style=flat-square)
-![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-304%20hrs%2025%20mins-blue?style=flat-square)
+![Code Time](https://img.shields.io/badge/Code%20Time-522%20hrs%2036%20mins-blue?style=flat-square)
+![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-304%20hrs%2059%20mins-blue?style=flat-square)
 
 📊 **This Week I Spent My Time On**
 
@@ -63,46 +63,46 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Other                    3 hrs 23 mins       ███████████████████████░░   92.91 %
-Markdown                 7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 %
-Rust                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 %
-XML                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.22 %
+Other                    2 hrs 41 mins       ███████████████████░░░░░░   77.48 %
+Markdown                 21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.17 %
+C                        13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.69 %
+Rust                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.57 %
+Emacs Lisp               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 %
 
 🔥 Editors:
-OpenCode                 1 hr 18 mins        █████████░░░░░░░░░░░░░░░░   36.01 %
-Opencode Cli             1 hr 16 mins        █████████░░░░░░░░░░░░░░░░   35.13 %
-Antigravity              34 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.82 %
-Zed                      23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.94 %
-Emacs                    4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 %
+OpenCode                 1 hr 9 mins         ████████░░░░░░░░░░░░░░░░░   33.20 %
+Opencode Cli             49 mins             ██████░░░░░░░░░░░░░░░░░░░   23.48 %
+Antigravity              34 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.55 %
+Zed                      23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.44 %
+Emacs                    21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.34 %
 
 💻 Operating System:
-Linux                    3 hrs 38 mins       █████████████████████████   100.00 %
+Linux                    3 hrs 29 mins       █████████████████████████   100.00 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 3 hrs 38 mins (99.78%)
+⏱ AI Coding Time: 3 hrs 17 mins (94.42%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 451,575 Input Tokens, 76,860 Output Tokens
+🔤 587,929 Input Tokens, 121,694 Output Tokens
 
-🧠 14 AI Sessions, 61 AI Prompts
+🧠 16 AI Sessions, 55 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 K                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
-GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 Zed                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
 📝 Concise Prompter — average 22 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
-Last Updated on 25/12/2026 10:32:20 UTC
+Last Updated on 26/12/2026 09:58:01 UTC
 <!--END_SECTION:waka-->
 
 </details>
