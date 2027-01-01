@@ -63,31 +63,31 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-Other                    54 mins             ████████████████░░░░░░░░░   63.52 %
-C                        13 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.16 %
-Markdown                 13 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.86 %
-Emacs Lisp               3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 %
+C                        13 mins             ████████░░░░░░░░░░░░░░░░░   30.83 %
+Other                    13 mins             ████████░░░░░░░░░░░░░░░░░   30.41 %
+Markdown                 13 mins             ████████░░░░░░░░░░░░░░░░░   30.24 %
+Emacs Lisp               3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.51 %
 
 🔥 Editors:
-Opencode Cli             49 mins             ██████████████░░░░░░░░░░░   57.68 %
-Emacs                    21 mins             ██████░░░░░░░░░░░░░░░░░░░   24.41 %
-Neovim                   10 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.08 %
-OpenCode                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 %
+Emacs                    21 mins             ████████████░░░░░░░░░░░░░   46.55 %
+Opencode Cli             11 mins             ██████░░░░░░░░░░░░░░░░░░░   24.73 %
+Neovim                   10 mins             ██████░░░░░░░░░░░░░░░░░░░   23.03 %
+OpenCode                 2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 %
 
 💻 Operating System:
-Linux                    1 hr 26 mins        █████████████████████████   100.00 %
+Linux                    45 mins             █████████████████████████   100.00 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 1 hr 15 mins (87.08%)
+⏱ AI Coding Time: 34 mins (75.36%)
 
 ✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 342,053 Input Tokens, 115,137 Output Tokens
+🔤 230,614 Input Tokens, 68,527 Output Tokens
 
-🧠 7 AI Sessions, 24 AI Prompts
+🧠 5 AI Sessions, 16 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
 
@@ -98,7 +98,7 @@ DeepSeek                 0 lines             ░░░░░░░░░░░�
 🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
-Last Updated on 31/12/2026 10:54:16 UTC
+Last Updated on 01/01/2027 11:04:37 UTC
 <!--END_SECTION:waka-->
 
 </details>
