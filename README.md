@@ -23,11 +23,11 @@ Building useful tools and exploring systems programming — mostly CLI/TUI utili
 ## Recent Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [2026 回顾，以及 2027 想继续做的事](https://void-zero.me/blog/posts/2026-year-in-review) - 2027-01-01
 - [Arch Linux 设备适配记录：MACO-L-H 255 指纹识别驱动（Microarray 3274:8012）配置指南](https://void-zero.me/blog/posts/arch-linux-maco-l-h-255-fingerprint-driver) - 2026-07-21
 - [bili-tools v0.1.5 重磅更新：全平台自动化构建与包管理分发](https://void-zero.me/blog/posts/bili-tools-v0-1-5-release) - 2026-07-19
 - [Weekly #1 - Anything Goes](https://void-zero.me/blog/posts/weekly_001) - 2025-11-30
 - [Java 动态代理](https://void-zero.me/blog/posts/dynamic_proxy) - 2025-11-24
-- [多线程的状态](https://void-zero.me/blog/posts/thread) - 2025-11-23
 
 <!-- BLOG-POST-LIST:END -->
 
@@ -63,42 +63,23 @@ Listening on [Spotify](https://open.spotify.com/user/31btad7bicxtayw57fcr4h6gomf
 🕑︎ Time Zone: Asia/Hong_Kong
 
 💬 Programming Languages:
-C                        13 mins             ████████░░░░░░░░░░░░░░░░░   30.83 %
-Other                    13 mins             ████████░░░░░░░░░░░░░░░░░   30.41 %
-Markdown                 13 mins             ████████░░░░░░░░░░░░░░░░░   30.24 %
-Emacs Lisp               3 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.51 %
+Java                     0 secs              █████████████████░░░░░░░░   67.24 %
+Markdown                 0 secs              ████████░░░░░░░░░░░░░░░░░   32.76 %
 
 🔥 Editors:
-Emacs                    21 mins             ████████████░░░░░░░░░░░░░   46.55 %
-Opencode Cli             11 mins             ██████░░░░░░░░░░░░░░░░░░░   24.73 %
-Neovim                   10 mins             ██████░░░░░░░░░░░░░░░░░░░   23.03 %
-OpenCode                 2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.68 %
+IntelliJ IDEA            0 secs              █████████████████████████   100.00 %
 
 💻 Operating System:
-Linux                    45 mins             █████████████████████████   100.00 %
+Mac                      0 secs              █████████████████████████   100.00 %
 ```
 
 🤖 **AI Coding This Week**
 
 ```text
-⏱ AI Coding Time: 34 mins (75.36%)
-
-✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
-
-🔤 230,614 Input Tokens, 68,527 Output Tokens
-
-🧠 5 AI Sessions, 16 AI Prompts
-
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 %
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
-📝 Concise Prompter — average 16 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
-Last Updated on 01/01/2027 11:04:37 UTC
+Last Updated on 02/01/2027 10:22:43 UTC
 <!--END_SECTION:waka-->
 
 </details>
